@@ -4,7 +4,6 @@ const nextConfig = {
   output: "export",
   trailingSlash: true,
   basePath: `/${repo}`,
-  assetPrefix: `/${repo}/`,
   images: { unoptimized: true },
   env: { NEXT_PUBLIC_BASE_PATH: `/${repo}` },
   // The engine is plain TypeScript written for Node, so its relative imports carry .js extensions.
