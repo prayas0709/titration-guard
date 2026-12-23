@@ -153,7 +153,7 @@ export default function Page() {
       <footer className="wrap">
         <p>
           Built by <a href="https://github.com/prayas0709">Prayas Mohanty</a>. Engine is plain TypeScript with no runtime
-          dependencies; the page runs the same compiled engine the tests and the eval run. Label facts come from the
+          dependencies; the page runs the same engine source the tests and the eval are built from. Label facts come from the
           public openFDA drug label API; the catalogue snapshot is public product cards. No patient data, no real
           prescriptions, nothing written to any pharmacy system.
         </p>

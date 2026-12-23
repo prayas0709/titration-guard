@@ -110,7 +110,7 @@ npm run demo      # build the static page into docs/
 npm run refresh   # re-pull the openFDA label snapshot and rebuild the data files
 ```
 
-The demo page runs the same compiled engine the tests run: `app/Checker.tsx` imports `src/engine`, and the static export ships that code to the browser, so what you type is evaluated locally with no server call.
+The demo page runs the same engine source the tests run: `app/Checker.tsx` imports `src/engine`, the tests import the compiled `dist/` build of it, and the static export ships that code to the browser, so what you type is evaluated locally with no server call.
 
 Stack: React 19, Next.js 15 (static export), TypeScript. Label data from the public [openFDA drug label API](https://open.fda.gov/apis/drug/label/).
 
