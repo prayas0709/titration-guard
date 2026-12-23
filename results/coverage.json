@@ -1,0 +1,302 @@
+{
+ "generated_at": "2026-12-23T05:21:01.262Z",
+ "catalogue_source": "https://mrmed.in/ home page product cards, captured 2026-12-23",
+ "catalogue_rows": 31,
+ "mapped_rows": 11,
+ "unmapped_rows": 20,
+ "molecules": [
+  {
+   "moleculeId": "tirzepatide-mounjaro",
+   "brand": "Mounjaro",
+   "strengths": [
+    {
+     "strengthMg": 2.5,
+     "listed": true,
+     "inStock": true,
+     "cards": [
+      {
+       "name": "Mounjaro 2.5mg KwikPen",
+       "priceInr": 10899,
+       "inStock": true,
+       "coldChain": true
+      }
+     ]
+    },
+    {
+     "strengthMg": 5,
+     "listed": false,
+     "inStock": false,
+     "cards": []
+    },
+    {
+     "strengthMg": 7.5,
+     "listed": true,
+     "inStock": true,
+     "cards": [
+      {
+       "name": "Mounjaro 7.5mg KwikPen",
+       "priceInr": 16999,
+       "inStock": true,
+       "coldChain": true
+      }
+     ]
+    },
+    {
+     "strengthMg": 10,
+     "listed": true,
+     "inStock": true,
+     "cards": [
+      {
+       "name": "Mounjaro 10mg KwikPen",
+       "priceInr": 16999,
+       "inStock": true,
+       "coldChain": true
+      }
+     ]
+    },
+    {
+     "strengthMg": 12.5,
+     "listed": false,
+     "inStock": false,
+     "cards": []
+    },
+    {
+     "strengthMg": 15,
+     "listed": false,
+     "inStock": false,
+     "cards": []
+    }
+   ],
+   "fullLadderListed": false,
+   "breaksAtMg": 5
+  },
+  {
+   "moleculeId": "semaglutide-wegovy",
+   "brand": "Wegovy",
+   "strengths": [
+    {
+     "strengthMg": 0.25,
+     "listed": true,
+     "inStock": true,
+     "cards": [
+      {
+       "name": "Wegovy 0.25mg FlexTouch",
+       "priceInr": 4811,
+       "inStock": true,
+       "coldChain": true
+      }
+     ]
+    },
+    {
+     "strengthMg": 0.5,
+     "listed": true,
+     "inStock": true,
+     "cards": [
+      {
+       "name": "Wegovy 0.5mg FlexTouch",
+       "priceInr": 6885,
+       "inStock": true,
+       "coldChain": true
+      }
+     ]
+    },
+    {
+     "strengthMg": 1,
+     "listed": true,
+     "inStock": true,
+     "cards": [
+      {
+       "name": "Wegovy 1mg FlexTouch",
+       "priceInr": 7735,
+       "inStock": true,
+       "coldChain": true
+      }
+     ]
+    },
+    {
+     "strengthMg": 1.7,
+     "listed": true,
+     "inStock": true,
+     "cards": [
+      {
+       "name": "Wegovy 1.7mg FlexTouch",
+       "priceInr": 10838,
+       "inStock": true,
+       "coldChain": true
+      }
+     ]
+    },
+    {
+     "strengthMg": 2.4,
+     "listed": true,
+     "inStock": true,
+     "cards": [
+      {
+       "name": "Wegovy 2.4mg FlexTouch",
+       "priceInr": 13940,
+       "inStock": true,
+       "coldChain": true
+      }
+     ]
+    }
+   ],
+   "fullLadderListed": true,
+   "breaksAtMg": null
+  },
+  {
+   "moleculeId": "semaglutide-ozempic",
+   "brand": "Ozempic",
+   "strengths": [
+    {
+     "strengthMg": 0.25,
+     "listed": true,
+     "inStock": true,
+     "cards": [
+      {
+       "name": "Ozempic 0.25mg Injection",
+       "priceInr": 4811,
+       "inStock": true,
+       "coldChain": true
+      }
+     ]
+    },
+    {
+     "strengthMg": 0.5,
+     "listed": true,
+     "inStock": true,
+     "cards": [
+      {
+       "name": "Ozempic 0.5mg Injection",
+       "priceInr": 6885,
+       "inStock": true,
+       "coldChain": true
+      }
+     ]
+    },
+    {
+     "strengthMg": 1,
+     "listed": true,
+     "inStock": true,
+     "cards": [
+      {
+       "name": "Ozempic 1mg Injection",
+       "priceInr": 7735,
+       "inStock": true,
+       "coldChain": true
+      }
+     ]
+    },
+    {
+     "strengthMg": 2,
+     "listed": false,
+     "inStock": false,
+     "cards": []
+    }
+   ],
+   "fullLadderListed": false,
+   "breaksAtMg": 2
+  },
+  {
+   "moleculeId": "liraglutide-victoza",
+   "brand": "Victoza",
+   "strengths": [
+    {
+     "strengthMg": 0.6,
+     "listed": false,
+     "inStock": false,
+     "cards": []
+    },
+    {
+     "strengthMg": 1.2,
+     "listed": false,
+     "inStock": false,
+     "cards": []
+    },
+    {
+     "strengthMg": 1.8,
+     "listed": false,
+     "inStock": false,
+     "cards": []
+    }
+   ],
+   "fullLadderListed": false,
+   "breaksAtMg": 0.6
+  },
+  {
+   "moleculeId": "liraglutide-saxenda",
+   "brand": "Saxenda",
+   "strengths": [
+    {
+     "strengthMg": 0.6,
+     "listed": false,
+     "inStock": false,
+     "cards": []
+    },
+    {
+     "strengthMg": 1.2,
+     "listed": false,
+     "inStock": false,
+     "cards": []
+    },
+    {
+     "strengthMg": 1.8,
+     "listed": false,
+     "inStock": false,
+     "cards": []
+    },
+    {
+     "strengthMg": 2.4,
+     "listed": false,
+     "inStock": false,
+     "cards": []
+    },
+    {
+     "strengthMg": 3,
+     "listed": false,
+     "inStock": false,
+     "cards": []
+    }
+   ],
+   "fullLadderListed": false,
+   "breaksAtMg": 0.6
+  },
+  {
+   "moleculeId": "dulaglutide-trulicity",
+   "brand": "Trulicity",
+   "strengths": [
+    {
+     "strengthMg": 0.75,
+     "listed": false,
+     "inStock": false,
+     "cards": []
+    },
+    {
+     "strengthMg": 1.5,
+     "listed": false,
+     "inStock": false,
+     "cards": []
+    },
+    {
+     "strengthMg": 3,
+     "listed": false,
+     "inStock": false,
+     "cards": []
+    },
+    {
+     "strengthMg": 4.5,
+     "listed": false,
+     "inStock": false,
+     "cards": []
+    }
+   ],
+   "fullLadderListed": false,
+   "breaksAtMg": 0.75
+  }
+ ],
+ "cold_chain_agreement": {
+  "cards": 11,
+  "cardSaysColdChain": 11,
+  "labelSaysColdChain": 6,
+  "agree": true
+ }
+}

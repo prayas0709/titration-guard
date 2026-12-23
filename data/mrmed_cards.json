@@ -1,0 +1,348 @@
+[
+ {
+  "name": "Mounjaro 2.5mg KwikPen",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 10899,
+  "mrp": 13125,
+  "discount_pct": 17,
+  "out_of_stock": false
+ },
+ {
+  "name": "Mounjaro 7.5mg KwikPen",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 16999,
+  "mrp": 20625,
+  "discount_pct": 18,
+  "out_of_stock": false
+ },
+ {
+  "name": "Mounjaro 10mg KwikPen",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 16999,
+  "mrp": 20625,
+  "discount_pct": 18,
+  "out_of_stock": false
+ },
+ {
+  "name": "Wegovy 0.5mg FlexTouch",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 6885,
+  "mrp": 8100,
+  "discount_pct": 15,
+  "out_of_stock": false
+ },
+ {
+  "name": "Wegovy 1mg FlexTouch",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 7735,
+  "mrp": 9100,
+  "discount_pct": 15,
+  "out_of_stock": false
+ },
+ {
+  "name": "Wegovy 1.7mg FlexTouch",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 10838,
+  "mrp": 12750,
+  "discount_pct": 15,
+  "out_of_stock": false
+ },
+ {
+  "name": "Wegovy 2.4mg FlexTouch",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 13940,
+  "mrp": 16400,
+  "discount_pct": 15,
+  "out_of_stock": false
+ },
+ {
+  "name": "Yurpeak 2.5mg Kwikpen",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 11444,
+  "mrp": 13125,
+  "discount_pct": 13,
+  "out_of_stock": false
+ },
+ {
+  "name": "Yurpeak 7.5mg Kwikpen",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 17538,
+  "mrp": 20625,
+  "discount_pct": 15,
+  "out_of_stock": false
+ },
+ {
+  "name": "Yurpeak 10mg Kwikpen",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 17538,
+  "mrp": 20625,
+  "discount_pct": 15,
+  "out_of_stock": false
+ },
+ {
+  "name": "Ozempic 0.25mg Injection",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 4811,
+  "mrp": 5660,
+  "discount_pct": 15,
+  "out_of_stock": false
+ },
+ {
+  "name": "Ozempic 0.5mg Injection",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 6885,
+  "mrp": 8100,
+  "discount_pct": 15,
+  "out_of_stock": false
+ },
+ {
+  "name": "Ozempic 1mg Injection",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 7735,
+  "mrp": 9100,
+  "discount_pct": 15,
+  "out_of_stock": false
+ },
+ {
+  "name": "Poviztra 0.25mg FlexTouch",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 3520,
+  "mrp": 3999,
+  "discount_pct": 12,
+  "out_of_stock": false
+ },
+ {
+  "name": "Poviztra 0.5mg FlexTouch",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 4400,
+  "mrp": 4999,
+  "discount_pct": 12,
+  "out_of_stock": false
+ },
+ {
+  "name": "Poviztra 1mg FlexTouch",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 5100,
+  "mrp": 5999,
+  "discount_pct": 15,
+  "out_of_stock": false
+ },
+ {
+  "name": "Poviztra 1.7mg FlexTouch",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 6800,
+  "mrp": 7999,
+  "discount_pct": 15,
+  "out_of_stock": false
+ },
+ {
+  "name": "Poviztra 2.4mg FlexTouch",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 7650,
+  "mrp": 8999,
+  "discount_pct": 15,
+  "out_of_stock": false
+ },
+ {
+  "name": "Rybelsus 7mg Tablet",
+  "flags": [
+   "Rx Required"
+  ],
+  "price": 2970,
+  "mrp": 3300,
+  "discount_pct": 10,
+  "out_of_stock": false
+ },
+ {
+  "name": "Gliptoza 6mg Injection",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 1725,
+  "mrp": 1875,
+  "discount_pct": 8,
+  "out_of_stock": false
+ },
+ {
+  "name": "Lyrato 6mg Injection",
+  "flags": [
+   "Cold Chain",
+   "Out of Stock",
+   "Rx Required"
+  ],
+  "price": 1725,
+  "mrp": 1875,
+  "discount_pct": 8,
+  "out_of_stock": true
+ },
+ {
+  "name": "Wegovy 0.25mg FlexTouch",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 4811,
+  "mrp": 5660,
+  "discount_pct": 15,
+  "out_of_stock": false
+ },
+ {
+  "name": "Obeda 2mg FlexTouch",
+  "flags": [
+   "Cold Chain",
+   "Out of Stock",
+   "Rx Required"
+  ],
+  "price": 3696,
+  "mrp": 4200,
+  "discount_pct": 12,
+  "out_of_stock": true
+ },
+ {
+  "name": "Obeda 4mg FlexTouch",
+  "flags": [
+   "Cold Chain",
+   "Out of Stock",
+   "Rx Required"
+  ],
+  "price": 3696,
+  "mrp": 4200,
+  "discount_pct": 12,
+  "out_of_stock": true
+ },
+ {
+  "name": "Mashlo 2mg FlexTouch",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 3696,
+  "mrp": 4200,
+  "discount_pct": 12,
+  "out_of_stock": false
+ },
+ {
+  "name": "Mashlo 4mg FlexTouch",
+  "flags": [
+   "Cold Chain",
+   "Out of Stock",
+   "Rx Required"
+  ],
+  "price": 3696,
+  "mrp": 4200,
+  "discount_pct": 12,
+  "out_of_stock": true
+ },
+ {
+  "name": "Olymviq 2mg FlexTouch",
+  "flags": [
+   "Cold Chain",
+   "Out of Stock",
+   "Rx Required"
+  ],
+  "price": 3696,
+  "mrp": 4200,
+  "discount_pct": 12,
+  "out_of_stock": true
+ },
+ {
+  "name": "Olymviq 4mg FlexTouch",
+  "flags": [
+   "Cold Chain",
+   "Out of Stock",
+   "Rx Required"
+  ],
+  "price": 3696,
+  "mrp": 4200,
+  "discount_pct": 12,
+  "out_of_stock": true
+ },
+ {
+  "name": "Semanext 15mg Cartridge 3ml",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 7437,
+  "mrp": 8749,
+  "discount_pct": 15,
+  "out_of_stock": false
+ },
+ {
+  "name": "Extensior 0.25mg Injection",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 7140,
+  "mrp": 8400,
+  "discount_pct": 15,
+  "out_of_stock": false
+ },
+ {
+  "name": "Extensior 0.5mg Injection",
+  "flags": [
+   "Cold Chain",
+   "Rx Required"
+  ],
+  "price": 8160,
+  "mrp": 9600,
+  "discount_pct": null,
+  "out_of_stock": false
+ }
+]

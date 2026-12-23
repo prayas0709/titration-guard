@@ -1,0 +1,84 @@
+{
+ "run_at": "2026-12-23T05:21:46.686Z",
+ "node": "v22.23.5",
+ "engine": "dist/engine (compiled from src/engine)",
+ "cases": 188,
+ "passed": 188,
+ "accuracy_pct": 100,
+ "decision_pct": 100,
+ "plan_pct": 100,
+ "price_pct": 100,
+ "silent_wrong_plans": 0,
+ "by_class": {
+  "titration": {
+   "total": 63,
+   "passed": 63,
+   "decision": 63,
+   "plan": 63
+  },
+  "fixed": {
+   "total": 54,
+   "passed": 54,
+   "decision": 54,
+   "plan": 54
+  },
+  "infeasible": {
+   "total": 6,
+   "passed": 6,
+   "decision": 6,
+   "plan": 6
+  },
+  "boundary": {
+   "total": 42,
+   "passed": 42,
+   "decision": 42,
+   "plan": 42
+  },
+  "off-label-strength": {
+   "total": 6,
+   "passed": 6,
+   "decision": 6,
+   "plan": 6
+  },
+  "missing-strength": {
+   "total": 2,
+   "passed": 2,
+   "decision": 2,
+   "plan": 2
+  },
+  "missing-duration": {
+   "total": 2,
+   "passed": 2,
+   "decision": 2,
+   "plan": 2
+  },
+  "unknown-drug": {
+   "total": 2,
+   "passed": 2,
+   "decision": 2,
+   "plan": 2
+  },
+  "stock-gap": {
+   "total": 5,
+   "passed": 5,
+   "decision": 5,
+   "plan": 5
+  },
+  "pen-count": {
+   "total": 6,
+   "passed": 6,
+   "decision": 6,
+   "plan": 6
+  }
+ },
+ "latency_ms": {
+  "p50": 0.01,
+  "p95": 0.06
+ },
+ "failures": [],
+ "property_sweep": {
+  "cases": 2000,
+  "disagreements": 0,
+  "sample_disagreements": []
+ }
+}

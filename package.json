@@ -1,0 +1,28 @@
+{
+  "name": "titration-guard",
+  "version": "1.0.0",
+  "description": "Intake and fulfilment checks for dose-titration injectables in an online pharmacy",
+  "scripts": {
+    "build": "tsc -p tsconfig.engine.json",
+    "cases": "node eval/gen-cases.mjs",
+    "eval": "npm run build && node eval/run.mjs",
+    "test": "npm run build && node --test tests/",
+    "demo": "next build && rm -rf docs && cp -r out docs",
+    "coverage": "node eval/coverage.mjs",
+    "refresh": "node scripts/fetch-reference.mjs && node scripts/build-data.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "next": "^15.5.31",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "5.9"
+  },
+  "private": false,
+  "type": "commonjs"
+}

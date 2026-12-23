@@ -1,0 +1,188 @@
+{"id":"titration-001","class":"titration","text":"Mounjaro to 5mg, 8 weeks","expect":{"decision":"substitute","plan":[[2.5,4,1],[5,4,1]],"totalInr":null,"minWeeks":5}}
+{"id":"titration-002","class":"titration","text":"Mounjaro to 5mg, 12 weeks","expect":{"decision":"substitute","plan":[[2.5,4,1],[5,8,2]],"totalInr":null,"minWeeks":5}}
+{"id":"titration-003","class":"titration","text":"Mounjaro to 5mg, 16 weeks","expect":{"decision":"substitute","plan":[[2.5,4,1],[5,12,3]],"totalInr":null,"minWeeks":5}}
+{"id":"titration-004","class":"titration","text":"Mounjaro to 5mg, 24 weeks","expect":{"decision":"substitute","plan":[[2.5,4,1],[5,20,5]],"totalInr":null,"minWeeks":5}}
+{"id":"titration-005","class":"titration","text":"Mounjaro to 7.5mg, 12 weeks","expect":{"decision":"substitute","plan":[[2.5,4,1],[5,4,1],[7.5,4,1]],"totalInr":null,"minWeeks":9}}
+{"id":"titration-006","class":"titration","text":"Mounjaro to 7.5mg, 16 weeks","expect":{"decision":"substitute","plan":[[2.5,4,1],[5,4,1],[7.5,8,2]],"totalInr":null,"minWeeks":9}}
+{"id":"titration-007","class":"titration","text":"Mounjaro to 7.5mg, 24 weeks","expect":{"decision":"substitute","plan":[[2.5,4,1],[5,4,1],[7.5,16,4]],"totalInr":null,"minWeeks":9}}
+{"id":"titration-008","class":"titration","text":"Mounjaro to 10mg, 16 weeks","expect":{"decision":"substitute","plan":[[2.5,4,1],[5,4,1],[7.5,4,1],[10,4,1]],"totalInr":null,"minWeeks":13}}
+{"id":"titration-009","class":"titration","text":"Mounjaro to 10mg, 24 weeks","expect":{"decision":"substitute","plan":[[2.5,4,1],[5,4,1],[7.5,4,1],[10,12,3]],"totalInr":null,"minWeeks":13}}
+{"id":"titration-010","class":"titration","text":"Mounjaro to 12.5mg, 24 weeks","expect":{"decision":"substitute","plan":[[2.5,4,1],[5,4,1],[7.5,4,1],[10,4,1],[12.5,8,2]],"totalInr":null,"minWeeks":17}}
+{"id":"titration-011","class":"titration","text":"Mounjaro to 15mg, 24 weeks","expect":{"decision":"substitute","plan":[[2.5,4,1],[5,4,1],[7.5,4,1],[10,4,1],[12.5,4,1],[15,4,1]],"totalInr":null,"minWeeks":21}}
+{"id":"titration-012","class":"titration","text":"Wegovy to 0.5mg, 8 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,4],[0.5,4,4]],"totalInr":46784,"minWeeks":5}}
+{"id":"titration-013","class":"titration","text":"Wegovy to 0.5mg, 12 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,4],[0.5,8,8]],"totalInr":74324,"minWeeks":5}}
+{"id":"titration-014","class":"titration","text":"Wegovy to 0.5mg, 16 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,4],[0.5,12,12]],"totalInr":101864,"minWeeks":5}}
+{"id":"titration-015","class":"titration","text":"Wegovy to 0.5mg, 24 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,4],[0.5,20,20]],"totalInr":156944,"minWeeks":5}}
+{"id":"titration-016","class":"titration","text":"Wegovy to 1mg, 12 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,4],[0.5,4,4],[1,4,4]],"totalInr":77724,"minWeeks":9}}
+{"id":"titration-017","class":"titration","text":"Wegovy to 1mg, 16 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,4],[0.5,4,4],[1,8,8]],"totalInr":108664,"minWeeks":9}}
+{"id":"titration-018","class":"titration","text":"Wegovy to 1mg, 24 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,4],[0.5,4,4],[1,16,16]],"totalInr":170544,"minWeeks":9}}
+{"id":"titration-019","class":"titration","text":"Wegovy to 1.7mg, 16 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,4],[0.5,4,4],[1,4,4],[1.7,4,4]],"totalInr":121076,"minWeeks":13}}
+{"id":"titration-020","class":"titration","text":"Wegovy to 1.7mg, 24 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,4],[0.5,4,4],[1,4,4],[1.7,12,12]],"totalInr":207780,"minWeeks":13}}
+{"id":"titration-021","class":"titration","text":"Wegovy to 2.4mg, 24 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,4],[0.5,4,4],[1,4,4],[1.7,4,4],[2.4,8,8]],"totalInr":232596,"minWeeks":17}}
+{"id":"titration-022","class":"titration","text":"Ozempic to 0.5mg, 8 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,1],[0.5,4,1]],"totalInr":11696,"minWeeks":5}}
+{"id":"titration-023","class":"titration","text":"Ozempic to 0.5mg, 12 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,1],[0.5,8,2]],"totalInr":18581,"minWeeks":5}}
+{"id":"titration-024","class":"titration","text":"Ozempic to 0.5mg, 16 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,1],[0.5,12,3]],"totalInr":25466,"minWeeks":5}}
+{"id":"titration-025","class":"titration","text":"Ozempic to 0.5mg, 24 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,1],[0.5,20,5]],"totalInr":39236,"minWeeks":5}}
+{"id":"titration-026","class":"titration","text":"Ozempic to 1mg, 12 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,1],[0.5,4,1],[1,4,1]],"totalInr":19431,"minWeeks":9}}
+{"id":"titration-027","class":"titration","text":"Ozempic to 1mg, 16 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,1],[0.5,4,1],[1,8,2]],"totalInr":27166,"minWeeks":9}}
+{"id":"titration-028","class":"titration","text":"Ozempic to 1mg, 24 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,1],[0.5,4,1],[1,16,4]],"totalInr":42636,"minWeeks":9}}
+{"id":"titration-029","class":"titration","text":"Ozempic to 2mg, 16 weeks","expect":{"decision":"substitute","plan":[[0.25,4,1],[0.5,4,1],[1,4,1],[2,4,1]],"totalInr":null,"minWeeks":13}}
+{"id":"titration-030","class":"titration","text":"Ozempic to 2mg, 24 weeks","expect":{"decision":"substitute","plan":[[0.25,4,1],[0.5,4,1],[1,4,1],[2,12,3]],"totalInr":null,"minWeeks":13}}
+{"id":"titration-031","class":"titration","text":"Victoza to 1.2mg, 8 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,7,4]],"totalInr":null,"minWeeks":2}}
+{"id":"titration-032","class":"titration","text":"Victoza to 1.2mg, 12 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,11,6]],"totalInr":null,"minWeeks":2}}
+{"id":"titration-033","class":"titration","text":"Victoza to 1.2mg, 16 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,15,7]],"totalInr":null,"minWeeks":2}}
+{"id":"titration-034","class":"titration","text":"Victoza to 1.2mg, 24 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,23,11]],"totalInr":null,"minWeeks":2}}
+{"id":"titration-035","class":"titration","text":"Victoza to 1.8mg, 8 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,6,5]],"totalInr":null,"minWeeks":3}}
+{"id":"titration-036","class":"titration","text":"Victoza to 1.8mg, 12 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,10,7]],"totalInr":null,"minWeeks":3}}
+{"id":"titration-037","class":"titration","text":"Victoza to 1.8mg, 16 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,14,10]],"totalInr":null,"minWeeks":3}}
+{"id":"titration-038","class":"titration","text":"Victoza to 1.8mg, 24 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,22,16]],"totalInr":null,"minWeeks":3}}
+{"id":"titration-039","class":"titration","text":"Saxenda to 1.2mg, 8 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,7,4]],"totalInr":null,"minWeeks":2}}
+{"id":"titration-040","class":"titration","text":"Saxenda to 1.2mg, 12 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,11,6]],"totalInr":null,"minWeeks":2}}
+{"id":"titration-041","class":"titration","text":"Saxenda to 1.2mg, 16 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,15,7]],"totalInr":null,"minWeeks":2}}
+{"id":"titration-042","class":"titration","text":"Saxenda to 1.2mg, 24 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,23,11]],"totalInr":null,"minWeeks":2}}
+{"id":"titration-043","class":"titration","text":"Saxenda to 1.8mg, 8 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,6,5]],"totalInr":null,"minWeeks":3}}
+{"id":"titration-044","class":"titration","text":"Saxenda to 1.8mg, 12 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,10,7]],"totalInr":null,"minWeeks":3}}
+{"id":"titration-045","class":"titration","text":"Saxenda to 1.8mg, 16 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,14,10]],"totalInr":null,"minWeeks":3}}
+{"id":"titration-046","class":"titration","text":"Saxenda to 1.8mg, 24 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,22,16]],"totalInr":null,"minWeeks":3}}
+{"id":"titration-047","class":"titration","text":"Saxenda to 2.4mg, 8 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,1,1],[2.4,5,5]],"totalInr":null,"minWeeks":4}}
+{"id":"titration-048","class":"titration","text":"Saxenda to 2.4mg, 12 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,1,1],[2.4,9,9]],"totalInr":null,"minWeeks":4}}
+{"id":"titration-049","class":"titration","text":"Saxenda to 2.4mg, 16 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,1,1],[2.4,13,13]],"totalInr":null,"minWeeks":4}}
+{"id":"titration-050","class":"titration","text":"Saxenda to 2.4mg, 24 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,1,1],[2.4,21,21]],"totalInr":null,"minWeeks":4}}
+{"id":"titration-051","class":"titration","text":"Saxenda to 3mg, 8 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,1,1],[2.4,1,1],[3,4,5]],"totalInr":null,"minWeeks":5}}
+{"id":"titration-052","class":"titration","text":"Saxenda to 3mg, 12 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,1,1],[2.4,1,1],[3,8,10]],"totalInr":null,"minWeeks":5}}
+{"id":"titration-053","class":"titration","text":"Saxenda to 3mg, 16 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,1,1],[2.4,1,1],[3,12,14]],"totalInr":null,"minWeeks":5}}
+{"id":"titration-054","class":"titration","text":"Saxenda to 3mg, 24 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,1,1],[2.4,1,1],[3,20,24]],"totalInr":null,"minWeeks":5}}
+{"id":"titration-055","class":"titration","text":"Trulicity to 1.5mg, 8 weeks","expect":{"decision":"substitute","plan":[[0.75,4,4],[1.5,4,4]],"totalInr":null,"minWeeks":5}}
+{"id":"titration-056","class":"titration","text":"Trulicity to 1.5mg, 12 weeks","expect":{"decision":"substitute","plan":[[0.75,4,4],[1.5,8,8]],"totalInr":null,"minWeeks":5}}
+{"id":"titration-057","class":"titration","text":"Trulicity to 1.5mg, 16 weeks","expect":{"decision":"substitute","plan":[[0.75,4,4],[1.5,12,12]],"totalInr":null,"minWeeks":5}}
+{"id":"titration-058","class":"titration","text":"Trulicity to 1.5mg, 24 weeks","expect":{"decision":"substitute","plan":[[0.75,4,4],[1.5,20,20]],"totalInr":null,"minWeeks":5}}
+{"id":"titration-059","class":"titration","text":"Trulicity to 3mg, 12 weeks","expect":{"decision":"substitute","plan":[[0.75,4,4],[1.5,4,4],[3,4,4]],"totalInr":null,"minWeeks":9}}
+{"id":"titration-060","class":"titration","text":"Trulicity to 3mg, 16 weeks","expect":{"decision":"substitute","plan":[[0.75,4,4],[1.5,4,4],[3,8,8]],"totalInr":null,"minWeeks":9}}
+{"id":"titration-061","class":"titration","text":"Trulicity to 3mg, 24 weeks","expect":{"decision":"substitute","plan":[[0.75,4,4],[1.5,4,4],[3,16,16]],"totalInr":null,"minWeeks":9}}
+{"id":"titration-062","class":"titration","text":"Trulicity to 4.5mg, 16 weeks","expect":{"decision":"substitute","plan":[[0.75,4,4],[1.5,4,4],[3,4,4],[4.5,4,4]],"totalInr":null,"minWeeks":13}}
+{"id":"titration-063","class":"titration","text":"Trulicity to 4.5mg, 24 weeks","expect":{"decision":"substitute","plan":[[0.75,4,4],[1.5,4,4],[3,4,4],[4.5,12,12]],"totalInr":null,"minWeeks":13}}
+{"id":"fixed-064","class":"fixed","text":"Mounjaro 2.5mg, 4 weeks","expect":{"decision":"dispatch","plan":[[2.5,4,1]],"totalInr":10899}}
+{"id":"fixed-065","class":"fixed","text":"Mounjaro 2.5mg, 8 weeks","expect":{"decision":"dispatch","plan":[[2.5,8,2]],"totalInr":21798}}
+{"id":"fixed-066","class":"fixed","text":"Mounjaro 5mg, 4 weeks","expect":{"decision":"substitute","plan":[[5,4,1]],"totalInr":null}}
+{"id":"fixed-067","class":"fixed","text":"Mounjaro 5mg, 8 weeks","expect":{"decision":"substitute","plan":[[5,8,2]],"totalInr":null}}
+{"id":"fixed-068","class":"fixed","text":"Mounjaro 7.5mg, 4 weeks","expect":{"decision":"dispatch","plan":[[7.5,4,1]],"totalInr":16999}}
+{"id":"fixed-069","class":"fixed","text":"Mounjaro 7.5mg, 8 weeks","expect":{"decision":"dispatch","plan":[[7.5,8,2]],"totalInr":33998}}
+{"id":"fixed-070","class":"fixed","text":"Mounjaro 10mg, 4 weeks","expect":{"decision":"dispatch","plan":[[10,4,1]],"totalInr":16999}}
+{"id":"fixed-071","class":"fixed","text":"Mounjaro 10mg, 8 weeks","expect":{"decision":"dispatch","plan":[[10,8,2]],"totalInr":33998}}
+{"id":"fixed-072","class":"fixed","text":"Mounjaro 12.5mg, 4 weeks","expect":{"decision":"substitute","plan":[[12.5,4,1]],"totalInr":null}}
+{"id":"fixed-073","class":"fixed","text":"Mounjaro 12.5mg, 8 weeks","expect":{"decision":"substitute","plan":[[12.5,8,2]],"totalInr":null}}
+{"id":"fixed-074","class":"fixed","text":"Mounjaro 15mg, 4 weeks","expect":{"decision":"substitute","plan":[[15,4,1]],"totalInr":null}}
+{"id":"fixed-075","class":"fixed","text":"Mounjaro 15mg, 8 weeks","expect":{"decision":"substitute","plan":[[15,8,2]],"totalInr":null}}
+{"id":"fixed-076","class":"fixed","text":"Wegovy 0.25mg, 4 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,4]],"totalInr":19244}}
+{"id":"fixed-077","class":"fixed","text":"Wegovy 0.25mg, 8 weeks","expect":{"decision":"dispatch","plan":[[0.25,8,8]],"totalInr":38488}}
+{"id":"fixed-078","class":"fixed","text":"Wegovy 0.5mg, 4 weeks","expect":{"decision":"dispatch","plan":[[0.5,4,4]],"totalInr":27540}}
+{"id":"fixed-079","class":"fixed","text":"Wegovy 0.5mg, 8 weeks","expect":{"decision":"dispatch","plan":[[0.5,8,8]],"totalInr":55080}}
+{"id":"fixed-080","class":"fixed","text":"Wegovy 1mg, 4 weeks","expect":{"decision":"dispatch","plan":[[1,4,4]],"totalInr":30940}}
+{"id":"fixed-081","class":"fixed","text":"Wegovy 1mg, 8 weeks","expect":{"decision":"dispatch","plan":[[1,8,8]],"totalInr":61880}}
+{"id":"fixed-082","class":"fixed","text":"Wegovy 1.7mg, 4 weeks","expect":{"decision":"dispatch","plan":[[1.7,4,4]],"totalInr":43352}}
+{"id":"fixed-083","class":"fixed","text":"Wegovy 1.7mg, 8 weeks","expect":{"decision":"dispatch","plan":[[1.7,8,8]],"totalInr":86704}}
+{"id":"fixed-084","class":"fixed","text":"Wegovy 2.4mg, 4 weeks","expect":{"decision":"dispatch","plan":[[2.4,4,4]],"totalInr":55760}}
+{"id":"fixed-085","class":"fixed","text":"Wegovy 2.4mg, 8 weeks","expect":{"decision":"dispatch","plan":[[2.4,8,8]],"totalInr":111520}}
+{"id":"fixed-086","class":"fixed","text":"Ozempic 0.25mg, 4 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,1]],"totalInr":4811}}
+{"id":"fixed-087","class":"fixed","text":"Ozempic 0.25mg, 8 weeks","expect":{"decision":"dispatch","plan":[[0.25,8,2]],"totalInr":9622}}
+{"id":"fixed-088","class":"fixed","text":"Ozempic 0.5mg, 4 weeks","expect":{"decision":"dispatch","plan":[[0.5,4,1]],"totalInr":6885}}
+{"id":"fixed-089","class":"fixed","text":"Ozempic 0.5mg, 8 weeks","expect":{"decision":"dispatch","plan":[[0.5,8,2]],"totalInr":13770}}
+{"id":"fixed-090","class":"fixed","text":"Ozempic 1mg, 4 weeks","expect":{"decision":"dispatch","plan":[[1,4,1]],"totalInr":7735}}
+{"id":"fixed-091","class":"fixed","text":"Ozempic 1mg, 8 weeks","expect":{"decision":"dispatch","plan":[[1,8,2]],"totalInr":15470}}
+{"id":"fixed-092","class":"fixed","text":"Ozempic 2mg, 4 weeks","expect":{"decision":"substitute","plan":[[2,4,1]],"totalInr":null}}
+{"id":"fixed-093","class":"fixed","text":"Ozempic 2mg, 8 weeks","expect":{"decision":"substitute","plan":[[2,8,2]],"totalInr":null}}
+{"id":"fixed-094","class":"fixed","text":"Victoza 0.6mg, 4 weeks","expect":{"decision":"substitute","plan":[[0.6,4,1]],"totalInr":null}}
+{"id":"fixed-095","class":"fixed","text":"Victoza 0.6mg, 8 weeks","expect":{"decision":"substitute","plan":[[0.6,8,2]],"totalInr":null}}
+{"id":"fixed-096","class":"fixed","text":"Victoza 1.2mg, 4 weeks","expect":{"decision":"substitute","plan":[[1.2,4,2]],"totalInr":null}}
+{"id":"fixed-097","class":"fixed","text":"Victoza 1.2mg, 8 weeks","expect":{"decision":"substitute","plan":[[1.2,8,4]],"totalInr":null}}
+{"id":"fixed-098","class":"fixed","text":"Victoza 1.8mg, 4 weeks","expect":{"decision":"substitute","plan":[[1.8,4,3]],"totalInr":null}}
+{"id":"fixed-099","class":"fixed","text":"Victoza 1.8mg, 8 weeks","expect":{"decision":"substitute","plan":[[1.8,8,6]],"totalInr":null}}
+{"id":"fixed-100","class":"fixed","text":"Saxenda 0.6mg, 4 weeks","expect":{"decision":"substitute","plan":[[0.6,4,1]],"totalInr":null}}
+{"id":"fixed-101","class":"fixed","text":"Saxenda 0.6mg, 8 weeks","expect":{"decision":"substitute","plan":[[0.6,8,2]],"totalInr":null}}
+{"id":"fixed-102","class":"fixed","text":"Saxenda 1.2mg, 4 weeks","expect":{"decision":"substitute","plan":[[1.2,4,2]],"totalInr":null}}
+{"id":"fixed-103","class":"fixed","text":"Saxenda 1.2mg, 8 weeks","expect":{"decision":"substitute","plan":[[1.2,8,4]],"totalInr":null}}
+{"id":"fixed-104","class":"fixed","text":"Saxenda 1.8mg, 4 weeks","expect":{"decision":"substitute","plan":[[1.8,4,3]],"totalInr":null}}
+{"id":"fixed-105","class":"fixed","text":"Saxenda 1.8mg, 8 weeks","expect":{"decision":"substitute","plan":[[1.8,8,6]],"totalInr":null}}
+{"id":"fixed-106","class":"fixed","text":"Saxenda 2.4mg, 4 weeks","expect":{"decision":"substitute","plan":[[2.4,4,4]],"totalInr":null}}
+{"id":"fixed-107","class":"fixed","text":"Saxenda 2.4mg, 8 weeks","expect":{"decision":"substitute","plan":[[2.4,8,8]],"totalInr":null}}
+{"id":"fixed-108","class":"fixed","text":"Saxenda 3mg, 4 weeks","expect":{"decision":"substitute","plan":[[3,4,5]],"totalInr":null}}
+{"id":"fixed-109","class":"fixed","text":"Saxenda 3mg, 8 weeks","expect":{"decision":"substitute","plan":[[3,8,10]],"totalInr":null}}
+{"id":"fixed-110","class":"fixed","text":"Trulicity 0.75mg, 4 weeks","expect":{"decision":"substitute","plan":[[0.75,4,4]],"totalInr":null}}
+{"id":"fixed-111","class":"fixed","text":"Trulicity 0.75mg, 8 weeks","expect":{"decision":"substitute","plan":[[0.75,8,8]],"totalInr":null}}
+{"id":"fixed-112","class":"fixed","text":"Trulicity 1.5mg, 4 weeks","expect":{"decision":"substitute","plan":[[1.5,4,4]],"totalInr":null}}
+{"id":"fixed-113","class":"fixed","text":"Trulicity 1.5mg, 8 weeks","expect":{"decision":"substitute","plan":[[1.5,8,8]],"totalInr":null}}
+{"id":"fixed-114","class":"fixed","text":"Trulicity 3mg, 4 weeks","expect":{"decision":"substitute","plan":[[3,4,4]],"totalInr":null}}
+{"id":"fixed-115","class":"fixed","text":"Trulicity 3mg, 8 weeks","expect":{"decision":"substitute","plan":[[3,8,8]],"totalInr":null}}
+{"id":"fixed-116","class":"fixed","text":"Trulicity 4.5mg, 4 weeks","expect":{"decision":"substitute","plan":[[4.5,4,4]],"totalInr":null}}
+{"id":"fixed-117","class":"fixed","text":"Trulicity 4.5mg, 8 weeks","expect":{"decision":"substitute","plan":[[4.5,8,8]],"totalInr":null}}
+{"id":"infeasible-118","class":"infeasible","text":"Mounjaro to 15mg, 17 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":21}}
+{"id":"infeasible-119","class":"infeasible","text":"Wegovy to 2.4mg, 13 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":17}}
+{"id":"infeasible-120","class":"infeasible","text":"Ozempic to 2mg, 9 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":13}}
+{"id":"infeasible-121","class":"infeasible","text":"Victoza to 1.8mg, 1 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":3}}
+{"id":"infeasible-122","class":"infeasible","text":"Saxenda to 3mg, 1 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":5}}
+{"id":"infeasible-123","class":"infeasible","text":"Trulicity to 4.5mg, 9 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":13}}
+{"id":"boundary-124","class":"boundary","text":"Mounjaro to 5mg, 5 weeks","expect":{"decision":"substitute","plan":[[2.5,4,1],[5,1,1]],"totalInr":null,"minWeeks":5}}
+{"id":"boundary-125","class":"boundary","text":"Mounjaro to 5mg, 4 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":5}}
+{"id":"boundary-126","class":"boundary","text":"Mounjaro to 7.5mg, 9 weeks","expect":{"decision":"substitute","plan":[[2.5,4,1],[5,4,1],[7.5,1,1]],"totalInr":null,"minWeeks":9}}
+{"id":"boundary-127","class":"boundary","text":"Mounjaro to 7.5mg, 8 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":9}}
+{"id":"boundary-128","class":"boundary","text":"Mounjaro to 10mg, 13 weeks","expect":{"decision":"substitute","plan":[[2.5,4,1],[5,4,1],[7.5,4,1],[10,1,1]],"totalInr":null,"minWeeks":13}}
+{"id":"boundary-129","class":"boundary","text":"Mounjaro to 10mg, 12 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":13}}
+{"id":"boundary-130","class":"boundary","text":"Mounjaro to 12.5mg, 17 weeks","expect":{"decision":"substitute","plan":[[2.5,4,1],[5,4,1],[7.5,4,1],[10,4,1],[12.5,1,1]],"totalInr":null,"minWeeks":17}}
+{"id":"boundary-131","class":"boundary","text":"Mounjaro to 12.5mg, 16 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":17}}
+{"id":"boundary-132","class":"boundary","text":"Mounjaro to 15mg, 21 weeks","expect":{"decision":"substitute","plan":[[2.5,4,1],[5,4,1],[7.5,4,1],[10,4,1],[12.5,4,1],[15,1,1]],"totalInr":null,"minWeeks":21}}
+{"id":"boundary-133","class":"boundary","text":"Mounjaro to 15mg, 20 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":21}}
+{"id":"boundary-134","class":"boundary","text":"Wegovy to 0.5mg, 5 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,4],[0.5,1,1]],"totalInr":26129,"minWeeks":5}}
+{"id":"boundary-135","class":"boundary","text":"Wegovy to 0.5mg, 4 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":5}}
+{"id":"boundary-136","class":"boundary","text":"Wegovy to 1mg, 9 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,4],[0.5,4,4],[1,1,1]],"totalInr":54519,"minWeeks":9}}
+{"id":"boundary-137","class":"boundary","text":"Wegovy to 1mg, 8 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":9}}
+{"id":"boundary-138","class":"boundary","text":"Wegovy to 1.7mg, 13 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,4],[0.5,4,4],[1,4,4],[1.7,1,1]],"totalInr":88562,"minWeeks":13}}
+{"id":"boundary-139","class":"boundary","text":"Wegovy to 1.7mg, 12 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":13}}
+{"id":"boundary-140","class":"boundary","text":"Wegovy to 2.4mg, 17 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,4],[0.5,4,4],[1,4,4],[1.7,4,4],[2.4,1,1]],"totalInr":135016,"minWeeks":17}}
+{"id":"boundary-141","class":"boundary","text":"Wegovy to 2.4mg, 16 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":17}}
+{"id":"boundary-142","class":"boundary","text":"Ozempic to 0.5mg, 5 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,1],[0.5,1,1]],"totalInr":11696,"minWeeks":5}}
+{"id":"boundary-143","class":"boundary","text":"Ozempic to 0.5mg, 4 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":5}}
+{"id":"boundary-144","class":"boundary","text":"Ozempic to 1mg, 9 weeks","expect":{"decision":"dispatch","plan":[[0.25,4,1],[0.5,4,1],[1,1,1]],"totalInr":19431,"minWeeks":9}}
+{"id":"boundary-145","class":"boundary","text":"Ozempic to 1mg, 8 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":9}}
+{"id":"boundary-146","class":"boundary","text":"Ozempic to 2mg, 13 weeks","expect":{"decision":"substitute","plan":[[0.25,4,1],[0.5,4,1],[1,4,1],[2,1,1]],"totalInr":null,"minWeeks":13}}
+{"id":"boundary-147","class":"boundary","text":"Ozempic to 2mg, 12 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":13}}
+{"id":"boundary-148","class":"boundary","text":"Victoza to 1.2mg, 2 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1]],"totalInr":null,"minWeeks":2}}
+{"id":"boundary-149","class":"boundary","text":"Victoza to 1.2mg, 1 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":2}}
+{"id":"boundary-150","class":"boundary","text":"Victoza to 1.8mg, 3 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,1,1]],"totalInr":null,"minWeeks":3}}
+{"id":"boundary-151","class":"boundary","text":"Victoza to 1.8mg, 2 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":3}}
+{"id":"boundary-152","class":"boundary","text":"Saxenda to 1.2mg, 2 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1]],"totalInr":null,"minWeeks":2}}
+{"id":"boundary-153","class":"boundary","text":"Saxenda to 1.2mg, 1 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":2}}
+{"id":"boundary-154","class":"boundary","text":"Saxenda to 1.8mg, 3 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,1,1]],"totalInr":null,"minWeeks":3}}
+{"id":"boundary-155","class":"boundary","text":"Saxenda to 1.8mg, 2 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":3}}
+{"id":"boundary-156","class":"boundary","text":"Saxenda to 2.4mg, 4 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,1,1],[2.4,1,1]],"totalInr":null,"minWeeks":4}}
+{"id":"boundary-157","class":"boundary","text":"Saxenda to 2.4mg, 3 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":4}}
+{"id":"boundary-158","class":"boundary","text":"Saxenda to 3mg, 5 weeks","expect":{"decision":"substitute","plan":[[0.6,1,1],[1.2,1,1],[1.8,1,1],[2.4,1,1],[3,1,2]],"totalInr":null,"minWeeks":5}}
+{"id":"boundary-159","class":"boundary","text":"Saxenda to 3mg, 4 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":5}}
+{"id":"boundary-160","class":"boundary","text":"Trulicity to 1.5mg, 5 weeks","expect":{"decision":"substitute","plan":[[0.75,4,4],[1.5,1,1]],"totalInr":null,"minWeeks":5}}
+{"id":"boundary-161","class":"boundary","text":"Trulicity to 1.5mg, 4 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":5}}
+{"id":"boundary-162","class":"boundary","text":"Trulicity to 3mg, 9 weeks","expect":{"decision":"substitute","plan":[[0.75,4,4],[1.5,4,4],[3,1,1]],"totalInr":null,"minWeeks":9}}
+{"id":"boundary-163","class":"boundary","text":"Trulicity to 3mg, 8 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":9}}
+{"id":"boundary-164","class":"boundary","text":"Trulicity to 4.5mg, 13 weeks","expect":{"decision":"substitute","plan":[[0.75,4,4],[1.5,4,4],[3,4,4],[4.5,1,1]],"totalInr":null,"minWeeks":13}}
+{"id":"boundary-165","class":"boundary","text":"Trulicity to 4.5mg, 12 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"infeasible-duration","minWeeks":13}}
+{"id":"off-label-strength-166","class":"off-label-strength","text":"Mounjaro to 2.8mg, 16 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"strength-not-on-label"}}
+{"id":"off-label-strength-167","class":"off-label-strength","text":"Wegovy to 0.55mg, 16 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"strength-not-on-label"}}
+{"id":"off-label-strength-168","class":"off-label-strength","text":"Ozempic to 0.55mg, 16 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"strength-not-on-label"}}
+{"id":"off-label-strength-169","class":"off-label-strength","text":"Victoza to 0.8999999999999999mg, 16 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"strength-not-on-label"}}
+{"id":"off-label-strength-170","class":"off-label-strength","text":"Saxenda to 0.8999999999999999mg, 16 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"strength-not-on-label"}}
+{"id":"off-label-strength-171","class":"off-label-strength","text":"Trulicity to 1.05mg, 16 weeks","expect":{"decision":"block","plan":[],"totalInr":null,"code":"strength-not-on-label"}}
+{"id":"missing-strength-172","class":"missing-strength","text":"Mounjaro 12 weeks","expect":{"decision":"clarify","plan":[],"totalInr":null,"code":"no-strength"}}
+{"id":"missing-strength-173","class":"missing-strength","text":"Ozempic for 8 weeks please","expect":{"decision":"clarify","plan":[],"totalInr":null,"code":"no-strength"}}
+{"id":"missing-duration-174","class":"missing-duration","text":"Mounjaro to 10mg","expect":{"decision":"clarify","plan":[],"totalInr":null,"code":"no-duration"}}
+{"id":"missing-duration-175","class":"missing-duration","text":"Wegovy to 1.7mg","expect":{"decision":"clarify","plan":[],"totalInr":null,"code":"no-duration"}}
+{"id":"unknown-drug-176","class":"unknown-drug","text":"Humira 40mg, 12 weeks","expect":{"decision":"clarify","plan":[],"totalInr":null,"code":"unknown-drug"}}
+{"id":"unknown-drug-177","class":"unknown-drug","text":"Atorvastatin 10mg, 8 weeks","expect":{"decision":"clarify","plan":[],"totalInr":null,"code":"unknown-drug"}}
+{"id":"stock-gap-178","class":"stock-gap","text":"Mounjaro to 5mg, 12 weeks","expect":{"decision":"substitute","plan":[[2.5,4,1],[5,8,2]],"totalInr":null,"code":"not-stocked"}}
+{"id":"stock-gap-179","class":"stock-gap","text":"Ozempic to 2mg, 13 weeks","expect":{"decision":"substitute","plan":[[0.25,4,1],[0.5,4,1],[1,4,1],[2,1,1]],"totalInr":null,"code":"not-stocked"}}
+{"id":"stock-gap-180","class":"stock-gap","text":"Victoza to 0.6mg, 12 weeks","expect":{"decision":"substitute","plan":[[0.6,12,3]],"totalInr":null,"code":"not-stocked"}}
+{"id":"stock-gap-181","class":"stock-gap","text":"Saxenda to 0.6mg, 12 weeks","expect":{"decision":"substitute","plan":[[0.6,12,3]],"totalInr":null,"code":"not-stocked"}}
+{"id":"stock-gap-182","class":"stock-gap","text":"Trulicity to 0.75mg, 12 weeks","expect":{"decision":"substitute","plan":[[0.75,12,12]],"totalInr":null,"code":"not-stocked"}}
+{"id":"pen-count-183","class":"pen-count","text":"Mounjaro 2.5mg x 3 pens","expect":{"decision":"dispatch","plan":[[2.5,12,3]],"totalInr":32697}}
+{"id":"pen-count-184","class":"pen-count","text":"Wegovy 0.25mg x 3 pens","expect":{"decision":"dispatch","plan":[[0.25,3,3]],"totalInr":14433}}
+{"id":"pen-count-185","class":"pen-count","text":"Ozempic 0.25mg x 3 pens","expect":{"decision":"dispatch","plan":[[0.25,12,3]],"totalInr":14433}}
+{"id":"pen-count-186","class":"pen-count","text":"Victoza 0.6mg x 3 pens","expect":{"decision":"substitute","plan":[[0.6,12,3]],"totalInr":null}}
+{"id":"pen-count-187","class":"pen-count","text":"Saxenda 0.6mg x 3 pens","expect":{"decision":"substitute","plan":[[0.6,12,3]],"totalInr":null}}
+{"id":"pen-count-188","class":"pen-count","text":"Trulicity 0.75mg x 3 pens","expect":{"decision":"substitute","plan":[[0.75,3,3]],"totalInr":null}}
